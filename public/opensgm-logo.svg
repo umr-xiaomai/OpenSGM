@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="mg1_b1" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="46%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="mg1_hi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mg1_b2" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="50%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <path d="M 256,54 C 210,162 146,304 76,434 C 122,424 156,412 182,396 C 208,312 238,224 268,148 C 264,112 260,82 256,54 Z" fill="url(#mg1_b1)"/>
+  <path d="M 256,54 C 210,162 146,304 76,434 C 104,418 124,404 138,390 C 186,284 228,182 260,96 C 258,80 257,66 256,54 Z" fill="url(#mg1_hi)"/>
+  <path d="M 284,142 C 332,238 386,342 436,434 C 362,388 286,356 206,348 C 256,318 302,306 346,314 C 322,256 298,198 284,142 Z" fill="url(#mg1_b2)"/>
+</svg>

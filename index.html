@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="motion-safe:scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>OpenSGM</title>
+    <meta name="description" content="" />
+    <link rel="icon" type="image/svg+xml" href="./opensgm-logo.svg"
+      data-light-href="./opensgm-logo.svg" data-dark-href="./opensgm-logo-dark.svg" />
+
+    <!-- Theme initialization: default to light mode unless 'dark' is explicitly stored in localStorage -->
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#141414');
+            var icon = document.querySelector('link[rel="icon"][data-dark-href]');
+            if (icon) icon.setAttribute('href', icon.dataset.darkHref);
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (_) {}
+      })();
+    </script>
+
+  </head>
+  <body class="bg-background text-foreground antialiased selection:bg-foreground selection:text-background min-h-screen">
+    <div id="app"><!--ssg:app--></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

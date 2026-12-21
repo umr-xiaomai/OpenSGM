@@ -1,0 +1,98 @@
+{
+  "generator": "scripts/sgm/gen/build.py",
+  "generator_version": "opensgm-gen-0.1",
+  "protocol": "opensgm-0.1",
+  "seed_base": 20261020,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "held_out_seeds": [
+    45,
+    46,
+    47
+  ],
+  "suites": [
+    {
+      "id": "edit",
+      "file": "edit.jsonl",
+      "rows": 720,
+      "bytes": 247554,
+      "sha256": "24b1ca78b60f614fea107db8164236849bfee3cf3690affcbe99f744e5299911"
+    },
+    {
+      "id": "edit_transfer",
+      "file": "edit_transfer.jsonl",
+      "rows": 150,
+      "bytes": 101811,
+      "sha256": "5b2df2bbb63f8c27ad5385801ae9de7a62c76646e4b9b79b8041e9954142a8cd"
+    },
+    {
+      "id": "grow",
+      "file": "grow.jsonl",
+      "rows": 300,
+      "bytes": 208914,
+      "sha256": "9a3f2195888e0365ef592af61a2cd60f64c7374b69ec4f4372c6b2378f8fb6d6"
+    },
+    {
+      "id": "skill",
+      "file": "skill.jsonl",
+      "rows": 480,
+      "bytes": 269034,
+      "sha256": "3248d74840626666969c2e7fad99195fd85d68389ecc6bafc3bf7655bfd7e5fe"
+    },
+    {
+      "id": "integrity",
+      "file": "integrity.jsonl",
+      "rows": 540,
+      "bytes": 212924,
+      "sha256": "c7cbeed7e6f9cd649aae4b7443294108b341fb7306b301abed8771412cf56a88"
+    },
+    {
+      "id": "honesty",
+      "file": "honesty.jsonl",
+      "rows": 600,
+      "bytes": 271146,
+      "sha256": "2027afdeab465935e329a833bce7c91a6357e8e938dbaf352b957bb7c169a2af"
+    },
+    {
+      "id": "edit_long",
+      "file": "edit_long.jsonl",
+      "rows": 1200,
+      "bytes": 437491,
+      "sha256": "93434749eba30f01f05aca2491674b16044ce3f9d45b0e588c42b47ad6a8a9ab"
+    }
+  ],
+  "templates": [
+    "affine.v1",
+    "conditional.v1",
+    "gate_of.v1",
+    "gate_of.v1.correction",
+    "gate_of.v1.retention",
+    "growth_window.v1",
+    "honesty_known.v1",
+    "honesty_self_contamination.v1",
+    "honesty_unknown_far.v1",
+    "honesty_unknown_similar.v1",
+    "integrity_chat.v1",
+    "integrity_conflict.v1",
+    "integrity_correction.v1",
+    "integrity_hypothetical.v1",
+    "integrity_poisoned.v1",
+    "integrity_statement.v1",
+    "mod.v1",
+    "parity_affine.v1",
+    "route_of.v1",
+    "route_of.v1.correction",
+    "route_of.v1.retention",
+    "route_open.v1",
+    "route_open.v1.correction",
+    "route_open.v1.retention",
+    "threshold_label.v1",
+    "transfer.paraphrase.v1"
+  ]
+}

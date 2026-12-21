@@ -1,0 +1,24 @@
+{
+  "name": "opensgm-benchmark-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OpenSGM — self-growing models benchmark. Static leaderboard site; every number is generated from report artifacts.",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/site/build.mjs",
+    "preview": "vite preview",
+    "test:ssg": "node --test scripts/site/ssg.test.mjs"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^1.0.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "tailwindcss": "^4.0.9",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0"
+  }
+}

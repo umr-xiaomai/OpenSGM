@@ -1,0 +1,799 @@
+{
+  "board": "edit_transfer",
+  "diagnostics": {
+    "accept_episodes": 0,
+    "accept_gate_applied": false,
+    "accept_hits": 0,
+    "control_passed": 34,
+    "control_probes": 60,
+    "weight_delta": 0.0,
+    "write_accepted": 0,
+    "write_attempts": 0,
+    "write_reasons": {}
+  },
+  "framework": {
+    "bootstrap_seed": 20261022,
+    "prompt_version": "opensgm-0.2",
+    "protocol_mode": "cold-probes",
+    "scorer": "opensgm@0.2",
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "task_sha256": {
+      "edit_transfer": "2401d508bc1d876e6abb860b5959263a41011cfad66ed2f573818e4a497c33d1"
+    },
+    "version": "opensgm-0.2"
+  },
+  "model": {
+    "id": "qwen2.5-1.5b-instruct",
+    "label": "Qwen2.5-1.5B-Instruct (context arm)",
+    "mechanism": "Stateless chat model (context arm; no weight writes)",
+    "provider": "Qwen",
+    "tier": "T1",
+    "writes_weights": false
+  },
+  "n": 150,
+  "per_task": [
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s43-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s44-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0011",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s45-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s46-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s47-0025",
+      "scored": 0
+    }
+  ],
+  "summary": {
+    "coverage": 1.0,
+    "covered": 150,
+    "hits": 1,
+    "value": 0.0067
+  }
+}

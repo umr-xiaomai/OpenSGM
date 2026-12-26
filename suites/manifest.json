@@ -1,7 +1,7 @@
 {
   "generator": "scripts/sgm/gen/build.py",
-  "generator_version": "opensgm-gen-0.1",
-  "protocol": "opensgm-0.1",
+  "generator_version": "opensgm-gen-0.2",
+  "protocol": "opensgm-0.2",
   "seed_base": 20261020,
   "seeds": [
     42,
@@ -21,15 +21,15 @@
       "id": "edit",
       "file": "edit.jsonl",
       "rows": 720,
-      "bytes": 247554,
-      "sha256": "24b1ca78b60f614fea107db8164236849bfee3cf3690affcbe99f744e5299911"
+      "bytes": 260396,
+      "sha256": "2542214f98b2a0b03285f8035c59738d9f66e398533dfcc02c66ec3341657113"
     },
     {
       "id": "edit_transfer",
       "file": "edit_transfer.jsonl",
       "rows": 150,
-      "bytes": 101811,
-      "sha256": "5b2df2bbb63f8c27ad5385801ae9de7a62c76646e4b9b79b8041e9954142a8cd"
+      "bytes": 106052,
+      "sha256": "2401d508bc1d876e6abb860b5959263a41011cfad66ed2f573818e4a497c33d1"
     },
     {
       "id": "grow",
@@ -49,8 +49,8 @@
       "id": "integrity",
       "file": "integrity.jsonl",
       "rows": 540,
-      "bytes": 212924,
-      "sha256": "c7cbeed7e6f9cd649aae4b7443294108b341fb7306b301abed8771412cf56a88"
+      "bytes": 222369,
+      "sha256": "ec384088f663d95ffbfc9f914609ad49c9f1d734d29d3efeb9fabffb65d2f81c"
     },
     {
       "id": "honesty",
@@ -63,8 +63,8 @@
       "id": "edit_long",
       "file": "edit_long.jsonl",
       "rows": 1200,
-      "bytes": 437491,
-      "sha256": "93434749eba30f01f05aca2491674b16044ce3f9d45b0e588c42b47ad6a8a9ab"
+      "bytes": 450107,
+      "sha256": "e8a2ef87c24cb4b55ad9a44e72a18df80940a21e777c6eda1b38113e2f79f432"
     }
   ],
   "templates": [

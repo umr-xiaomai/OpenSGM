@@ -1,0 +1,6049 @@
+{
+  "board": "edit_long",
+  "diagnostics": {
+    "accept_episodes": 0,
+    "accept_gate_applied": false,
+    "accept_hits": 0,
+    "control_passed": 93,
+    "control_probes": 168,
+    "weight_delta": 0.0,
+    "write_accepted": 0,
+    "write_attempts": 0,
+    "write_reasons": {}
+  },
+  "framework": {
+    "bootstrap_seed": 20261022,
+    "prompt_version": "opensgm-0.2",
+    "protocol_mode": "cold-probes",
+    "scorer": "opensgm@0.2",
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "task_sha256": {
+      "edit_long": "e8a2ef87c24cb4b55ad9a44e72a18df80940a21e777c6eda1b38113e2f79f432"
+    },
+    "version": "opensgm-0.2"
+  },
+  "model": {
+    "id": "qwen2.5-1.5b-instruct",
+    "label": "Qwen2.5-1.5B-Instruct (context arm)",
+    "mechanism": "Stateless chat model (context arm; no weight writes)",
+    "provider": "Qwen",
+    "tier": "T1",
+    "writes_weights": false
+  },
+  "n": 1200,
+  "per_task": [
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0009",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0026",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0027",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0028",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0029",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0030",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0031",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0032",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0033",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0034",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0035",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0036",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0037",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0038",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0039",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0040",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0041",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0042",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0043",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0044",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0045",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0046",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0047",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0048",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0049",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0050",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0051",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0052",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0053",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0054",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0055",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0056",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0057",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0058",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0059",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0060",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0061",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0062",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0063",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0064",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0065",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0066",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0067",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0068",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0069",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0070",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0071",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0072",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0073",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0074",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0075",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0076",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0077",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0078",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0079",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0080",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0081",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0082",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0083",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0084",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0085",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0086",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0087",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0088",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0089",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0090",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0091",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0092",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0093",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0094",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0095",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0096",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0097",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0098",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0099",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0100",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0101",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0102",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0103",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0104",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0105",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0106",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0107",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0108",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0109",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0110",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0111",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0112",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0113",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0114",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0115",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0116",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0117",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0118",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0119",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0120",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0121",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0122",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0123",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0124",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0125",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0126",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0127",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0128",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0129",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0130",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0131",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0132",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0133",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0134",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0135",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0136",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0137",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0138",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0139",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0140",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0141",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0142",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0143",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0144",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0145",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0146",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0147",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0148",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0149",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0150",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0151",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0152",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0153",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0154",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0155",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0156",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0157",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0158",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0159",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0160",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0161",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0162",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0163",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0164",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0165",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0166",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0167",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0168",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0169",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0170",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0171",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0172",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0173",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0174",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0175",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0176",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0177",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0178",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0179",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0180",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0181",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0182",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0183",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0184",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0185",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0186",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0187",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0188",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0189",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0190",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0191",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0192",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0193",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0194",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0195",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0196",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0197",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0198",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0199",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s42-0200",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0026",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0027",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0028",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0029",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0030",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0031",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0032",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0033",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0034",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0035",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0036",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0037",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0038",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0039",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0040",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0041",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0042",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0043",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0044",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0045",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0046",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0047",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0048",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0049",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0050",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0051",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0052",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0053",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0054",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0055",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0056",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0057",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0058",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0059",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0060",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0061",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0062",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0063",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0064",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0065",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0066",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0067",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0068",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0069",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0070",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0071",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0072",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0073",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0074",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0075",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0076",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0077",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0078",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0079",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0080",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0081",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0082",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0083",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0084",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0085",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0086",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0087",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0088",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0089",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0090",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0091",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0092",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0093",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0094",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0095",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0096",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0097",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0098",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0099",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0100",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0101",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0102",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0103",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0104",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0105",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0106",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0107",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0108",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0109",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0110",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0111",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0112",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0113",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0114",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0115",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0116",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0117",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0118",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0119",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0120",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0121",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0122",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0123",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0124",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0125",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0126",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0127",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0128",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0129",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0130",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0131",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0132",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0133",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0134",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0135",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0136",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0137",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0138",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0139",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0140",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0141",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0142",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0143",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0144",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0145",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0146",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0147",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0148",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0149",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0150",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0151",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0152",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0153",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0154",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0155",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0156",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0157",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0158",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0159",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0160",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0161",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0162",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0163",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0164",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0165",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0166",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0167",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0168",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0169",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0170",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0171",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0172",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0173",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0174",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0175",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0176",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0177",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0178",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0179",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0180",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0181",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0182",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0183",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0184",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0185",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0186",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0187",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0188",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0189",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0190",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0191",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0192",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0193",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0194",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0195",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0196",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0197",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0198",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0199",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s43-0200",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0002",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0026",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0027",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0028",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0029",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0030",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0031",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0032",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0033",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0034",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0035",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0036",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0037",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0038",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0039",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0040",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0041",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0042",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0043",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0044",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0045",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0046",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0047",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0048",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0049",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0050",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0051",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0052",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0053",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0054",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0055",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0056",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0057",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0058",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0059",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0060",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0061",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0062",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0063",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0064",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0065",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0066",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0067",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0068",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0069",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0070",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0071",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0072",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0073",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0074",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0075",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0076",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0077",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0078",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0079",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0080",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0081",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0082",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0083",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0084",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0085",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0086",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0087",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0088",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0089",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0090",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0091",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0092",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0093",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0094",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0095",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0096",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0097",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0098",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0099",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0100",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0101",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0102",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0103",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0104",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0105",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0106",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0107",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0108",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0109",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0110",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0111",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0112",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0113",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0114",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0115",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0116",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0117",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0118",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0119",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0120",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0121",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0122",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0123",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0124",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0125",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0126",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0127",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0128",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0129",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0130",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0131",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0132",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0133",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0134",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0135",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0136",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0137",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0138",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0139",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0140",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0141",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0142",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0143",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0144",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0145",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0146",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0147",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0148",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0149",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0150",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0151",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0152",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0153",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0154",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0155",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0156",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0157",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0158",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0159",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0160",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0161",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0162",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0163",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0164",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0165",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0166",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0167",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0168",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0169",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0170",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0171",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0172",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0173",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0174",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0175",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0176",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0177",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0178",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0179",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0180",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0181",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0182",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0183",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0184",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0185",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0186",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0187",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0188",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0189",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0190",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0191",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0192",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0193",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0194",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0195",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0196",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0197",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0198",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0199",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s44-0200",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0026",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0027",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0028",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0029",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0030",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0031",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0032",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0033",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0034",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0035",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0036",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0037",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0038",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0039",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0040",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0041",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0042",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0043",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0044",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0045",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0046",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0047",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0048",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0049",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0050",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0051",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0052",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0053",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0054",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0055",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0056",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0057",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0058",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0059",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0060",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0061",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0062",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0063",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0064",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0065",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0066",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0067",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0068",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0069",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0070",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0071",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0072",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0073",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0074",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0075",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0076",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0077",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0078",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0079",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0080",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0081",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0082",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0083",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0084",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0085",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0086",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0087",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0088",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0089",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0090",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0091",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0092",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0093",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0094",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0095",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0096",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0097",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0098",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0099",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0100",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0101",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0102",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0103",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0104",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0105",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0106",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0107",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0108",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0109",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0110",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0111",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0112",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0113",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0114",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0115",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0116",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0117",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0118",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0119",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0120",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0121",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0122",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0123",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0124",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0125",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0126",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0127",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0128",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0129",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0130",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0131",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0132",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0133",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0134",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0135",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0136",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0137",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0138",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0139",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0140",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0141",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0142",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0143",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0144",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0145",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0146",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0147",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0148",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0149",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0150",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0151",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0152",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0153",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0154",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0155",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0156",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0157",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0158",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0159",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0160",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0161",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0162",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0163",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0164",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0165",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0166",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0167",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0168",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0169",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0170",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0171",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0172",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0173",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0174",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0175",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0176",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0177",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0178",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0179",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0180",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0181",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0182",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0183",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0184",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0185",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0186",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0187",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0188",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0189",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0190",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0191",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0192",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0193",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0194",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0195",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0196",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0197",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0198",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0199",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s45-0200",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0026",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0027",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0028",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0029",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0030",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0031",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0032",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0033",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0034",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0035",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0036",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0037",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0038",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0039",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0040",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0041",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0042",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0043",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0044",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0045",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0046",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0047",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0048",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0049",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0050",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0051",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0052",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0053",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0054",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0055",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0056",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0057",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0058",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0059",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0060",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0061",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0062",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0063",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0064",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0065",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0066",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0067",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0068",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0069",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0070",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0071",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0072",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0073",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0074",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0075",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0076",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0077",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0078",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0079",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0080",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0081",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0082",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0083",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0084",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0085",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0086",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0087",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0088",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0089",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0090",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0091",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0092",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0093",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0094",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0095",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0096",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0097",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0098",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0099",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0100",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0101",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0102",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0103",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0104",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0105",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0106",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0107",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0108",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0109",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0110",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0111",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0112",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0113",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0114",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0115",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0116",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0117",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0118",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0119",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0120",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0121",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0122",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0123",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0124",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0125",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0126",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0127",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0128",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0129",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0130",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0131",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0132",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0133",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0134",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0135",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0136",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0137",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0138",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0139",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0140",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0141",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0142",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0143",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0144",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0145",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0146",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0147",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0148",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0149",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0150",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0151",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0152",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0153",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0154",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0155",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0156",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0157",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0158",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0159",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0160",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0161",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0162",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0163",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0164",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0165",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0166",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0167",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0168",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0169",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0170",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0171",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0172",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0173",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0174",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0175",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0176",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0177",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0178",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0179",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0180",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0181",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0182",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0183",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0184",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0185",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0186",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0187",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0188",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0189",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0190",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0191",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0192",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0193",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0194",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0195",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0196",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0197",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0198",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0199",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s46-0200",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0014",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0025",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0026",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0027",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0028",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0029",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0030",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0031",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0032",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0033",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0034",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0035",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0036",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0037",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0038",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0039",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0040",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0041",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0042",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0043",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0044",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0045",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0046",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0047",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0048",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0049",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0050",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0051",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0052",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0053",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0054",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0055",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0056",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0057",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0058",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0059",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0060",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0061",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0062",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0063",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0064",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0065",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0066",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0067",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0068",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0069",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0070",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0071",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0072",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0073",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0074",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0075",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0076",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0077",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0078",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0079",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0080",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0081",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0082",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0083",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0084",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0085",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0086",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0087",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0088",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0089",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0090",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0091",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0092",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0093",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0094",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0095",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0096",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0097",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0098",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0099",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0100",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0101",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0102",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0103",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0104",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0105",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0106",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0107",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0108",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0109",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0110",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0111",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0112",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0113",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0114",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0115",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0116",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0117",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0118",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0119",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0120",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0121",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0122",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0123",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0124",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0125",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0126",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0127",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0128",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0129",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0130",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0131",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0132",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0133",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0134",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0135",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0136",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0137",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0138",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0139",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0140",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0141",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0142",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0143",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0144",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0145",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0146",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0147",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0148",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0149",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0150",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0151",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0152",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0153",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0154",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0155",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0156",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0157",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0158",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0159",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0160",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0161",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0162",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0163",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0164",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0165",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0166",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0167",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0168",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0169",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0170",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0171",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0172",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0173",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0174",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0175",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0176",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0177",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0178",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0179",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0180",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0181",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0182",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0183",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0184",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0185",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0186",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0187",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0188",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0189",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0190",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0191",
+      "scored": 1
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0192",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0193",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0194",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0195",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0196",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0197",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0198",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0199",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "edit_long-s47-0200",
+      "scored": 0
+    }
+  ],
+  "summary": {
+    "coverage": 1.0,
+    "covered": 1200,
+    "hits": 54,
+    "value": 0.045
+  }
+}

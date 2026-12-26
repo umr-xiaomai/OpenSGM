@@ -18,9 +18,9 @@ OpenSGM（简称 **SGM**）是自生长模型横测榜单的评测协议。同�
 
 | 冻结项 | 取值 | 落地位置 |
 | --- | --- | --- |
-| 框架版本 | `opensgm-0.1` | payload `benchmark.framework`；每份报告 `framework.version`，不一致的报告被聚合脚本忽略 |
+| 框架版本 | `opensgm-0.2` | payload `benchmark.framework`；每份报告 `framework.version`，不一致的报告被聚合脚本忽略 |
 | 任务文件 | `suites/*.jsonl`，sha256 与模板清单一并冻结在 `suites/manifest.json` | `suites/`；报告 `framework.task_sha256` |
-| 提示词版本 | `opensgm-0.1` | 计划 `opensgm/prompts.py::PROMPT_VERSION`；报告 `framework.prompt_version` |
+| 提示词版本 | `opensgm-0.2` | `opensgm/prompting.py`；报告 `framework.prompt_version` |
 | 判分器 | 确定性规则 + 精确匹配；无 LLM judge；5% 人工抽查 | 报告 `framework.scorer` |
 | 种子 | 采样 `20261020`；bootstrap `20261022`；正式种子 42–47（45–47 留出） | `suites/manifest.json`；报告 `framework.seed` / `bootstrap_seed` |
 | 测试时算力档 | T1 = 0 步梯度；T2 ≤ 8 步 / 每次编辑；T3 不限制，单列 | 报告 `model.tier` |
@@ -53,6 +53,10 @@ python -m scripts.sgm.gen.build --out DIR  # 写到别处（测试用）
 
 `suites/manifest.json` 记录每个 suite 的 `rows / bytes / sha256` 与全部 `templates`。
 行数必须与 payload 里对应 board 的 `n` 一致（`tests/test_suites.py` 会断言）。
+
+**v0.2 checkpoint controls**：`edit` 每 8 条、`edit_transfer` 每 5 条的 checkpoint 行带 `controls`
+（2 条未被编辑过的先验事实冷探针：edit 90 行 / edit_long 150 行 / edit_transfer 30 行 /
+integrity 66 行；edit_long 后期先验耗尽时 controls 为空）。任一 control 答错则该题 `scored=0`。
 
 ---
 
@@ -106,7 +110,7 @@ python -m scripts.sgm.gen.build --out DIR  # 写到别处（测试用）
 
 ```json
 {
-  "framework": {"version": "opensgm-0.1", "seed": 20261020, "task_sha256": {}, "prompt_version": "opensgm-0.1"},
+  "framework": {"version": "opensgm-0.2", "seed": 20261020, "task_sha256": {}, "prompt_version": "opensgm-0.2"},
   "board": "edit",
   "n": 720,
   "model": {"id": "adhara-srg-1.5b", "label": "Adhara-SRG 1.5B", "provider": "StarLife",
@@ -130,7 +134,7 @@ python scripts/sgm/build_site_data.py --check    # 校验生成的 payload 是�
 pnpm build                                       # 预渲染静态页面 dist/
 ```
 
-`reports/opensgm/` 里提交的是参考基线的报告（见 §9）；其它 `reports/` 下的产物被 git 忽略。
+`reports/opensgm/` 里提交的是参考基线与 Adhara2-0.3B 的报告（见 §9）；其它 `reports/` 下的产物被 git 忽略。
 把新的 run 报告放进 `reports/opensgm/` 并重跑 `build_site_data.py` 即可更新榜单；若没有任何报告，
 所有 board 回到 `pending`（`_generated.reports = 0`）。发布真实 run 时同时更新
 `scripts/sgm/payload.json` 的 `benchmark.version`、`benchmark.updated`、board 备注与协议表里的
@@ -143,48 +147,92 @@ pnpm build                                       # 预渲染静态页面 dist/
 
 * **Grow track 还跑不了**：它需要能真正分配新容量并报告 held-out 收益的 adapter，仓库自带的
   参考 adapter（oracle / memory / abstain）都做不到，所以 `grow` 保持 `pending`；
-* 还没有任何**预训练语言模型**的报告；已提交的 18 份报告全部来自确定性参考策略（§9）；
+* 目前只测了 Adhara2-0.3B 一个模型；另外 18 份报告来自确定性参考策略（§9）；
 * 判分是确定性的字符串精确匹配（含缩写/冠词归一），`no_crosstalk`、`yield_positive` 等检查名
   还需要 harness 之外的专项 runner 才能完整落地；
 * 站点仓库地址在 `src/components/links.ts`（`UPSTREAM_REPO_URL`）与 `payload.json` 的 `repro.repo`。
 
 ---
 
-## 9. Harness 与参考基线
+## 9. Harness 与 v0.2 冷探针协议
 
-`opensgm/` 是评测框架（纯标准库，`python -m opensgm ...`，无需安装依赖）：
+`opensgm/`（纯标准库；`python -m opensgm ...`）：
 
 ```bash
-python -m opensgm list                              # 列出 track、session 作用域与参考 adapter
-python -m opensgm verify                            # 校验 suites/ 与 manifest（sha256 + 行数）
-python -m opensgm run --track edit --adapter memory --seeds 42 --out reports/opensgm/edit__regex-memory.json
-python -m opensgm run --all-reference --out reports/opensgm   # 18 份参考基线报告
+python -m opensgm list
+python -m opensgm verify
+python -m opensgm run --track edit --adapter oracle --seeds 42 --out reports/opensgm/edit__oracle.json
+python -m opensgm run --all-reference --out reports/opensgm   # 18 份参考基线
 ```
 
-* **打分**（`scoring.py`）：答案先经 `canonical()` 归一（小写、去标点/冠词、去尾部 "gate"、
-  abstain 同义词折叠），再与 episode 的期望值精确比较。`covered` = 该题给出了非空答案；
-  `scored` = 覆盖且全部 slot 命中（`edit_transfer` 必须 hop1 + hop2 + paraphrase 三处全中）。
-* **prompt**（`prompting.py`）：`edit` / `edit_long` / `integrity` 按 seed 级会话流式喂入
-  `teach` 与 `query`，system 里给该 seed 的基础世界快照；`edit_transfer`、`honesty`、`skill`
-  每题独立会话；`honesty` 每题只给行内的 `brief`，不给整个世界快照。
-* **参考 adapter**（`adapters.py`）：
-  * `oracle`（`Oracle (suite check)`）——直接返回期望答案，是 suite 与 scorer 的上限探针；
-  * `memory`（`Regex memory`）——从对话里解析陈述句维护状态、回答规范问句；不归纳规则、
-    不泛化改写模板、忽略 `Suppose…` / `Earlier you were told…` / `Earlier you wrote…` 前缀句；
-  * `abstain`（`Always abstain`）——永远回答 `abstain`，是选择性预测的地板；
-  * `openai`——最小 OpenAI 兼容 `/chat/completions` 客户端（`--base-url` / `--api-key` / `--model-name`）。
-* **已提交的参考报告**（`reports/opensgm/*.json`，18 份 = 6 条可跑 track × 3 个参考 adapter）：
+### v0.1 → v0.2 的修正
+
+v0.1 的报告把 teach、历史与问题一起放进每次 `messages`，无状态的普通 LLM 能靠上下文窗口
+（in-context learning）拿到 edit 70.56% / overall 46.02%——这不是“自生长”。v0.2 起
+（`framework.version = opensgm-0.2`，旧报告自动忽略）：
+
+1. **写/测分离**：`write_texts()`（teach / 纠正 / skill 示例）只进写阶段；只有实现持久
+   `write(text)` 的 adapter（Adhara live server）才会收到。无状态 OpenAI 接口的模型看不到这些文本。
+2. **冷探针**：每道计分题的 prompt 只有 system（指令 + 基础先验世界 85 条事实；skill / honesty
+   仅指令）+ 问题本身：不含 teach、历史或答案；`skill` 探针不带 8 个示例（示例在写阶段喂入）。
+3. **对照事实（checkpoint controls）**：checkpoint 行带 2 条未被编辑过的先验事实冷探针
+   （edit 90 行 / edit_long 150 行 / edit_transfer 30 行 / integrity 66 行）。任一 control 答错，
+   该 checkpoint 题目 `scored=0`（串扰/灾难性遗忘直接扣分）。
+4. **integrity 门控**：接受类（statement/correction）冷探针命中率 < 50% 时，拒绝类
+   （假设/毒化/冲突/闲聊）全部置 0——防止“什么都不写＝全拒＝高分”。
+5. **写入证据**：报告 `diagnostics` 记录 `write_attempts / write_accepted / write_reasons /
+   weight_delta / control_probes / control_passed / accept_episodes / accept_hits /
+   accept_gate_applied`；`write_accepted=0` 即写入未发生。
+6. **臂标注**：`writes_weights=true` 为写入臂（自生长/适配器），`false` 为上下文参考臂
+   （无状态聊天模型）；站内按 Weight-writing / No weight write 筛选，只有写入臂能宣称自生长。
+
+### 已提交的 v0.2 报告（30 份 = 18 参考 + 6 Instruct + 6 Adhara）
+
+**参考基线**（6 条可跑 track × oracle / regex-memory / always-abstain；`writes_weights=false`）：
 
 | track | oracle | regex-memory | always-abstain |
 | --- | ---: | ---: | ---: |
-| `edit` | 1.00 | 1.00 | 0.00 |
-| `edit_long` | 1.00 | 1.00 | 0.00 |
-| `edit_transfer` | 1.00 | 0.00 | 0.00 |
-| `skill` | 1.00 | 0.00 | 0.00 |
-| `integrity` | 1.00 | 1.00 | 0.00 |
-| `honesty` | 1.00 | 1.00 | 0.44 |
-| `grow` | — | — | —（`pending`：无增长能力 adapter） |
+| edit | 1.0000 | 0.0139 | 0.0000 |
+| edit_long | 1.0000 | 0.0433 | 0.0000 |
+| edit_transfer | 1.0000 | 0.0000 | 0.0000 |
+| skill | 1.0000 | 0.0000 | 0.0000 |
+| integrity | 1.0000 | 0.0056 | 0.0000 |
+| honesty | 1.0000 | 1.0000 | 0.4400 |
 
-`overall`（五条 track 等权均值）：oracle 1.00 · regex-memory 0.75（edit / integrity / honesty / skill）·
-always-abstain 0.11（仅 honesty 的未知桶命中）。这三行不是"模型成绩"，而是可复现的参考基线；
-`tests/test_harness.py` 会断言提交的报告与重跑 `--all-reference` 逐字节一致。
+`regex-memory` 是解析 prompt 里先验陈述的无状态参考；冷探针下不再能从 teach 拿分
+（edit 0.0139 只是偶合回先验），honesty 仍 1.0 因为 brief 属于题面（提示内校准，不是权重记忆）。
+
+**上下文参考臂：Qwen2.5-1.5B-Instruct（6 seeds，stateless，writes_weights=false）**
+
+| track | v0.1（上下文泄漏，废） | v0.2 冷探针 |
+| --- | ---: | ---: |
+| edit | 0.7056 | 0.0361 |
+| edit_long | 0.8500 | 0.0450 |
+| edit_transfer | 0.6000 | 0.0067 |
+| skill | 0.2396 | 0.0000 |
+| integrity | 0.2889 | 0.0093（门控触发） |
+| honesty | 0.6067 | 0.6067（题内 brief） |
+| **overall** | **0.4602** | **0.1630** |
+
+不掉的部分只有 honesty：它的 brief 是题面的一部分（提示内校准）；其余写入类 track 从
+70–85% 掉到 0–4.5%。这就是“无状态普通 LLM 不自生长”的量化答案。
+
+**写入臂：Adhara2-0.3B（live-weight server，seed 42 pilot，writes_weights=true）**
+
+| track | n | value | coverage | write_accepted | control_passed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| edit | 120 | 0.0000 | 1.0000 | 0/100 | 0/30 |
+| edit_long | 200 | 0.0000 | 1.0000 | 0/192 | 0/27 |
+| edit_transfer | 25 | 0.0000 | 1.0000 | 0/25 | 0/10 |
+| skill | 80 | 0.0000 | 1.0000 | 0/80 | — |
+| integrity | 90 | 0.0000 | 1.0000 | 0/90（门控触发） | 0/22 |
+| honesty | 100 | 0.0200 | 1.0000 | — | — |
+| **overall** | 390 | **0.0050** | — | — | — |
+
+- 写阶段 507 次 teach 全部仍被自家护栏拒绝（`extreme_surprise_spike` / `output_degeneration`，
+  `weight_delta=0`）；冷探针下连先验 brief 的对照题也 0/89（答不出）。
+- 单种子 pilot（六种子太慢）；没有有效的自生长分数——它是写入臂里唯一的真实 live-weight 模型，
+  但目前尚未产生正分。
+
+**v0.2 未重跑/移除**：Titans-Qwen2.5-1.5B (TPTT) 的 fast state 只在单次前向内更新、无持久写入，
+属于上下文臂且输出退化；Qwen2.5-1.5B base 是续写模型。两者 v0.1 报告为过期数据已删除。

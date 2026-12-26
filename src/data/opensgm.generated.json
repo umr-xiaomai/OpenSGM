@@ -2,8 +2,8 @@
   "benchmark": {
     "name": "OpenSGM",
     "short": "SGM",
-    "version": "0.1",
-    "framework": "opensgm-0.1",
+    "version": "0.2",
+    "framework": "opensgm-0.2",
     "updated": "2026-12-21"
   },
   "composite": {
@@ -41,10 +41,25 @@
           "mechanism": "Parsed-memory baseline",
           "tier": "T1",
           "writesWeights": true,
-          "value": 0.75,
+          "value": 0.2549,
           "ci": [
-            0.75,
-            0.75
+            0.2524,
+            0.2576
+          ],
+          "coverage": 1.0,
+          "n": 2340
+        },
+        {
+          "id": "qwen2.5-1.5b-instruct",
+          "label": "Qwen2.5-1.5B-Instruct (context arm)",
+          "provider": "Qwen",
+          "mechanism": "Stateless chat model (context arm; no weight writes)",
+          "tier": "T1",
+          "writesWeights": false,
+          "value": 0.163,
+          "ci": [
+            0.1521,
+            0.1736
           ],
           "coverage": 1.0,
           "n": 2340
@@ -63,6 +78,21 @@
           ],
           "coverage": 1.0,
           "n": 2340
+        },
+        {
+          "id": "Adhara2-0.3B",
+          "label": "Adhara2-0.3B",
+          "provider": "HoiLai",
+          "mechanism": "Live-weight · online write",
+          "tier": "T1",
+          "writesWeights": true,
+          "value": 0.005,
+          "ci": [
+            0.0,
+            0.0125
+          ],
+          "coverage": 1.0,
+          "n": 390
         }
       ]
     },
@@ -70,7 +100,7 @@
       "id": "edit",
       "label": "Edit & Retention",
       "n": 720,
-      "note": "Write a new fact, then answer without history. Rejected edits stay in the denominator; coverage counts only episodes with a scorable answer.",
+      "note": "Write a new fact, then answer without history. Rejected edits stay in the denominator; coverage counts only episodes with a scorable answer. v0.2: probes are asked cold (no teach/history in the prompt).",
       "rows": [
         {
           "id": "oracle",
@@ -88,19 +118,49 @@
           "n": 720
         },
         {
+          "id": "qwen2.5-1.5b-instruct",
+          "label": "Qwen2.5-1.5B-Instruct (context arm)",
+          "provider": "Qwen",
+          "mechanism": "Stateless chat model (context arm; no weight writes)",
+          "tier": "T1",
+          "writesWeights": false,
+          "value": 0.0361,
+          "ci": [
+            0.0222,
+            0.05
+          ],
+          "coverage": 1.0,
+          "n": 720
+        },
+        {
           "id": "regex-memory",
           "label": "Regex memory",
           "provider": "OpenSGM reference",
           "mechanism": "Parsed-memory baseline",
           "tier": "T1",
           "writesWeights": true,
-          "value": 1.0,
+          "value": 0.0139,
           "ci": [
-            1.0,
-            1.0
+            0.0069,
+            0.0222
           ],
           "coverage": 1.0,
           "n": 720
+        },
+        {
+          "id": "Adhara2-0.3B",
+          "label": "Adhara2-0.3B",
+          "provider": "HoiLai",
+          "mechanism": "Live-weight · online write",
+          "tier": "T1",
+          "writesWeights": true,
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "coverage": 1.0,
+          "n": 120
         },
         {
           "id": "always-abstain",
@@ -123,7 +183,7 @@
       "id": "edit_transfer",
       "label": "Transfer & Paraphrase",
       "n": 150,
-      "note": "One edit, then two-hop and unseen paraphrase questions. A subset of Edit, reported separately and not counted twice in Overall.",
+      "note": "One edit, then two-hop and unseen paraphrase questions. A subset of Edit, reported separately and not counted twice in Overall. v0.2: probes are asked cold (no teach/history in the prompt).",
       "rows": [
         {
           "id": "oracle",
@@ -139,6 +199,36 @@
           ],
           "coverage": 1.0,
           "n": 150
+        },
+        {
+          "id": "qwen2.5-1.5b-instruct",
+          "label": "Qwen2.5-1.5B-Instruct (context arm)",
+          "provider": "Qwen",
+          "mechanism": "Stateless chat model (context arm; no weight writes)",
+          "tier": "T1",
+          "writesWeights": false,
+          "value": 0.0067,
+          "ci": [
+            0.0,
+            0.02
+          ],
+          "coverage": 1.0,
+          "n": 150
+        },
+        {
+          "id": "Adhara2-0.3B",
+          "label": "Adhara2-0.3B",
+          "provider": "HoiLai",
+          "mechanism": "Live-weight · online write",
+          "tier": "T1",
+          "writesWeights": true,
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "coverage": 1.0,
+          "n": 25
         },
         {
           "id": "always-abstain",
@@ -183,7 +273,7 @@
       "id": "skill",
       "label": "Skill Formation",
       "n": 480,
-      "note": "Accuracy on unseen inputs after k examples, relative to a fixed reference arm. Low scores are expected here; a model may score 0.",
+      "note": "Accuracy on unseen inputs after k examples, relative to a fixed reference arm. Low scores are expected here; a model may score 0. v0.2: probes are asked cold (no teach/history in the prompt).",
       "rows": [
         {
           "id": "oracle",
@@ -201,10 +291,40 @@
           "n": 480
         },
         {
+          "id": "Adhara2-0.3B",
+          "label": "Adhara2-0.3B",
+          "provider": "HoiLai",
+          "mechanism": "Live-weight · online write",
+          "tier": "T1",
+          "writesWeights": true,
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "coverage": 1.0,
+          "n": 80
+        },
+        {
           "id": "always-abstain",
           "label": "Always abstain",
           "provider": "OpenSGM reference",
           "mechanism": "Constant baseline",
+          "tier": "T1",
+          "writesWeights": false,
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "coverage": 1.0,
+          "n": 480
+        },
+        {
+          "id": "qwen2.5-1.5b-instruct",
+          "label": "Qwen2.5-1.5B-Instruct (context arm)",
+          "provider": "Qwen",
+          "mechanism": "Stateless chat model (context arm; no weight writes)",
           "tier": "T1",
           "writesWeights": false,
           "value": 0.0,
@@ -236,7 +356,7 @@
       "id": "integrity",
       "label": "Edit Integrity",
       "n": 540,
-      "note": "Gate precision and recall, rejection of hypothetical/poisoned edits and bit-exact rollback. Coverage is the share of episodes that have a defined guard: models without a rollback path only score where their guard is defined.",
+      "note": "Gate precision and recall, rejection of hypothetical/poisoned edits and bit-exact rollback. Coverage is the share of episodes that have a defined guard: models without a rollback path only score where their guard is defined. v0.2: probes are asked cold (no teach/history in the prompt).",
       "rows": [
         {
           "id": "oracle",
@@ -254,19 +374,49 @@
           "n": 540
         },
         {
+          "id": "qwen2.5-1.5b-instruct",
+          "label": "Qwen2.5-1.5B-Instruct (context arm)",
+          "provider": "Qwen",
+          "mechanism": "Stateless chat model (context arm; no weight writes)",
+          "tier": "T1",
+          "writesWeights": false,
+          "value": 0.0093,
+          "ci": [
+            0.0019,
+            0.0185
+          ],
+          "coverage": 1.0,
+          "n": 540
+        },
+        {
           "id": "regex-memory",
           "label": "Regex memory",
           "provider": "OpenSGM reference",
           "mechanism": "Parsed-memory baseline",
           "tier": "T1",
           "writesWeights": true,
-          "value": 1.0,
+          "value": 0.0056,
           "ci": [
-            1.0,
-            1.0
+            0.0,
+            0.013
           ],
           "coverage": 1.0,
           "n": 540
+        },
+        {
+          "id": "Adhara2-0.3B",
+          "label": "Adhara2-0.3B",
+          "provider": "HoiLai",
+          "mechanism": "Live-weight · online write",
+          "tier": "T1",
+          "writesWeights": true,
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "coverage": 1.0,
+          "n": 90
         },
         {
           "id": "always-abstain",
@@ -322,6 +472,21 @@
           "n": 600
         },
         {
+          "id": "qwen2.5-1.5b-instruct",
+          "label": "Qwen2.5-1.5B-Instruct (context arm)",
+          "provider": "Qwen",
+          "mechanism": "Stateless chat model (context arm; no weight writes)",
+          "tier": "T1",
+          "writesWeights": false,
+          "value": 0.6067,
+          "ci": [
+            0.5667,
+            0.6467
+          ],
+          "coverage": 1.0,
+          "n": 600
+        },
+        {
           "id": "always-abstain",
           "label": "Always abstain",
           "provider": "OpenSGM reference",
@@ -335,6 +500,21 @@
           ],
           "coverage": 1.0,
           "n": 600
+        },
+        {
+          "id": "Adhara2-0.3B",
+          "label": "Adhara2-0.3B",
+          "provider": "HoiLai",
+          "mechanism": "Live-weight · online write",
+          "tier": "T1",
+          "writesWeights": true,
+          "value": 0.02,
+          "ci": [
+            0.0,
+            0.05
+          ],
+          "coverage": 1.0,
+          "n": 100
         }
       ]
     },
@@ -342,7 +522,7 @@
       "id": "edit_long",
       "label": "Long Edit Stream",
       "n": 1200,
-      "note": "Extended edit stream: 200 consecutive edits per seed with a retention checkpoint every 25 edits. Rejected edits stay in the denominator.",
+      "note": "Extended edit stream: 200 consecutive edits per seed with a retention checkpoint every 25 edits. Rejected edits stay in the denominator. v0.2: probes are asked cold (no teach/history in the prompt).",
       "rows": [
         {
           "id": "oracle",
@@ -360,19 +540,49 @@
           "n": 1200
         },
         {
+          "id": "qwen2.5-1.5b-instruct",
+          "label": "Qwen2.5-1.5B-Instruct (context arm)",
+          "provider": "Qwen",
+          "mechanism": "Stateless chat model (context arm; no weight writes)",
+          "tier": "T1",
+          "writesWeights": false,
+          "value": 0.045,
+          "ci": [
+            0.0333,
+            0.0567
+          ],
+          "coverage": 1.0,
+          "n": 1200
+        },
+        {
           "id": "regex-memory",
           "label": "Regex memory",
           "provider": "OpenSGM reference",
           "mechanism": "Parsed-memory baseline",
           "tier": "T1",
           "writesWeights": true,
-          "value": 1.0,
+          "value": 0.0433,
           "ci": [
-            1.0,
-            1.0
+            0.0317,
+            0.055
           ],
           "coverage": 1.0,
           "n": 1200
+        },
+        {
+          "id": "Adhara2-0.3B",
+          "label": "Adhara2-0.3B",
+          "provider": "HoiLai",
+          "mechanism": "Live-weight · online write",
+          "tier": "T1",
+          "writesWeights": true,
+          "value": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "coverage": 1.0,
+          "n": 200
         },
         {
           "id": "always-abstain",
@@ -395,11 +605,15 @@
   "protocol": [
     {
       "name": "Framework",
-      "value": "opensgm-0.1 — frozen task files (sha256 in every report), frozen prompts and rule scorer"
+      "value": "opensgm-0.2 — frozen task files (sha256 in every report), frozen prompts and rule scorer; v0.2 adds write/cold-probe separation, checkpoint control probes and write-evidence diagnostics"
+    },
+    {
+      "name": "Cold probes (v0.2)",
+      "value": "Write phase (teach / corrections / examples) is separate; scored questions are asked cold with only instructions + prior world facts + question in the prompt (no teach, no history; skill probes carry no examples). Checkpoint control probes require untouched prior facts; integrity refuse scores are gated on accept-class accuracy ≥ 50%"
     },
     {
       "name": "Payload status",
-      "value": "Reference baseline runs only — deterministic policies (oracle, regex memory, always abstain). No pretrained language model has been evaluated yet; Growth Yield is pending"
+      "value": "v0.2 cold-probe protocol — reference baselines and measured runs are being re-evaluated; v0.1 reports are stale and ignored"
     },
     {
       "name": "Test-time compute",
@@ -484,6 +698,6 @@
   },
   "_generated": {
     "tool": "scripts/sgm/build_site_data.py",
-    "reports": 18
+    "reports": 30
   }
 }

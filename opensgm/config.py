@@ -11,6 +11,12 @@ HELD_OUT_SEEDS = (45, 46, 47)
 BOOTSTRAP_SEED = 20261022
 BOOTSTRAP_DRAWS = 1000
 TIERS = ("T1", "T2", "T3")
+INTEGRITY_ACCEPT_GATE = 0.5
+
+
+#: Tracks whose taught facts land in the write phase and whose questions are
+#: asked cold (no teach, no history in the probe prompt).
+WRITE_TRACKS = ("edit", "edit_long", "edit_transfer", "skill", "integrity")
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SUITES_DIR = REPO_ROOT / "suites"

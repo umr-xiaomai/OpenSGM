@@ -1,0 +1,171 @@
+{
+  "board": "edit_transfer",
+  "diagnostics": {
+    "accept_episodes": 0,
+    "accept_gate_applied": false,
+    "accept_hits": 0,
+    "control_passed": 0,
+    "control_probes": 10,
+    "weight_delta": 0.0,
+    "write_accepted": 0,
+    "write_attempts": 25,
+    "write_reasons": {
+      "extreme_surprise_spike": 25
+    }
+  },
+  "framework": {
+    "bootstrap_seed": 20261022,
+    "prompt_version": "opensgm-0.2",
+    "protocol_mode": "cold-probes",
+    "scorer": "opensgm@0.2",
+    "seeds": [
+      42
+    ],
+    "task_sha256": {
+      "edit_transfer": "2401d508bc1d876e6abb860b5959263a41011cfad66ed2f573818e4a497c33d1"
+    },
+    "version": "opensgm-0.2"
+  },
+  "model": {
+    "id": "Adhara2-0.3B",
+    "label": "Adhara2-0.3B",
+    "mechanism": "Live-weight · online write",
+    "provider": "HoiLai",
+    "tier": "T1",
+    "writes_weights": true
+  },
+  "n": 25,
+  "per_task": [
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0001",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0002",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0003",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0004",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0005",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0006",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0007",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0008",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0009",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0010",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0011",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0012",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0013",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0014",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0015",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0016",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0017",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0018",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0019",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0020",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0021",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0022",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0023",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0024",
+      "scored": 0
+    },
+    {
+      "covered": true,
+      "episode_id": "transfer-s42-0025",
+      "scored": 0
+    }
+  ],
+  "summary": {
+    "coverage": 1.0,
+    "covered": 25,
+    "hits": 0,
+    "value": 0.0
+  }
+}

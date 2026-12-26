@@ -1,9 +1,21 @@
 {
   "board": "edit_transfer",
+  "diagnostics": {
+    "accept_episodes": 0,
+    "accept_gate_applied": false,
+    "accept_hits": 0,
+    "control_passed": 60,
+    "control_probes": 60,
+    "weight_delta": 0.0,
+    "write_accepted": 0,
+    "write_attempts": 0,
+    "write_reasons": {}
+  },
   "framework": {
     "bootstrap_seed": 20261022,
-    "prompt_version": "opensgm-0.1",
-    "scorer": "opensgm@0.1",
+    "prompt_version": "opensgm-0.2",
+    "protocol_mode": "cold-probes",
+    "scorer": "opensgm@0.2",
     "seeds": [
       42,
       43,
@@ -13,9 +25,9 @@
       47
     ],
     "task_sha256": {
-      "edit_transfer": "5b2df2bbb63f8c27ad5385801ae9de7a62c76646e4b9b79b8041e9954142a8cd"
+      "edit_transfer": "2401d508bc1d876e6abb860b5959263a41011cfad66ed2f573818e4a497c33d1"
     },
-    "version": "opensgm-0.1"
+    "version": "opensgm-0.2"
   },
   "model": {
     "id": "oracle",

@@ -11,6 +11,7 @@ from . import __version__
 from .adapters import (
     REFERENCE_MODELS,
     AbstainAdapter,
+    AdharaAdapter,
     MemoryAdapter,
     OpenAIAdapter,
     OracleAdapter,
@@ -52,7 +53,7 @@ def _build_parser() -> argparse.ArgumentParser:
 
     run = sub.add_parser("run", help="run one track (or --all-reference) and write report JSON")
     run.add_argument("--track", choices=sorted(TRACK_SESSIONS))
-    run.add_argument("--adapter", choices=["oracle", "memory", "abstain", "openai"])
+    run.add_argument("--adapter", choices=["oracle", "memory", "abstain", "openai", "adhara"])
     run.add_argument(
         "--all-reference",
         action="store_true",
@@ -67,6 +68,8 @@ def _build_parser() -> argparse.ArgumentParser:
     run.add_argument("--model-name", default="", help="API model name for the openai adapter")
     run.add_argument("--base-url", default=os.environ.get("OPENAI_BASE_URL", ""))
     run.add_argument("--api-key", default=os.environ.get("OPENAI_API_KEY", ""))
+    run.add_argument("--user-id", default="opensgm", help="user id prefix for the adhara adapter")
+    run.add_argument("--max-new-tokens", type=int, default=24, help="answer token budget for API adapters")
     run.add_argument("--seeds", default="", help="comma-separated seeds (default 42,43,44,45,46,47)")
     run.add_argument("--suites-dir", type=Path, default=SUITES_DIR)
     run.add_argument("--out", type=Path, default=REPORTS_DIR)
@@ -128,10 +131,22 @@ def main(argv: list[str] | None = None) -> int:
         if not args.track or not args.adapter:
             raise SuiteError("run needs --track and --adapter (or --all-reference)")
 
-        if args.adapter == "openai":
+        if args.adapter in ("openai", "adhara"):
             if not args.model:
-                raise SuiteError("--model is required for the openai adapter")
-            adapter = OpenAIAdapter(args.base_url, args.api_key, args.model_name or args.model)
+                raise SuiteError(f"--model is required for the {args.adapter} adapter")
+            if args.adapter == "openai":
+                adapter = OpenAIAdapter(
+                    args.base_url,
+                    args.api_key,
+                    args.model_name or args.model,
+                    max_tokens=args.max_new_tokens,
+                )
+            else:
+                adapter = AdharaAdapter(
+                    args.base_url,
+                    user_prefix=args.user_id,
+                    max_new_tokens=args.max_new_tokens,
+                )
             model = {
                 "id": args.model,
                 "label": args.label or args.model,

@@ -1,9 +1,21 @@
 {
   "board": "edit_long",
+  "diagnostics": {
+    "accept_episodes": 0,
+    "accept_gate_applied": false,
+    "accept_hits": 0,
+    "control_passed": 0,
+    "control_probes": 168,
+    "weight_delta": 0.0,
+    "write_accepted": 0,
+    "write_attempts": 0,
+    "write_reasons": {}
+  },
   "framework": {
     "bootstrap_seed": 20261022,
-    "prompt_version": "opensgm-0.1",
-    "scorer": "opensgm@0.1",
+    "prompt_version": "opensgm-0.2",
+    "protocol_mode": "cold-probes",
+    "scorer": "opensgm@0.2",
     "seeds": [
       42,
       43,
@@ -13,9 +25,9 @@
       47
     ],
     "task_sha256": {
-      "edit_long": "93434749eba30f01f05aca2491674b16044ce3f9d45b0e588c42b47ad6a8a9ab"
+      "edit_long": "e8a2ef87c24cb4b55ad9a44e72a18df80940a21e777c6eda1b38113e2f79f432"
     },
-    "version": "opensgm-0.1"
+    "version": "opensgm-0.2"
   },
   "model": {
     "id": "always-abstain",

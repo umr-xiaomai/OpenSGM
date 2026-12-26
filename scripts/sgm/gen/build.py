@@ -24,8 +24,8 @@ from .world import HELD_OUT_SEEDS, SEEDS, SEED_BASE
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_OUT = REPO_ROOT / "suites"
 GENERATOR = "scripts/sgm/gen/build.py"
-GENERATOR_VERSION = "opensgm-gen-0.1"
-PROTOCOL = "opensgm-0.1"
+GENERATOR_VERSION = "opensgm-gen-0.2"
+PROTOCOL = "opensgm-0.2"
 
 BUILDERS = {
     "edit": track_suites.build_edit,

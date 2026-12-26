@@ -2,8 +2,8 @@
   "benchmark": {
     "name": "OpenSGM",
     "short": "SGM",
-    "version": "0.1",
-    "framework": "opensgm-0.1",
+    "version": "0.2",
+    "framework": "opensgm-0.2",
     "updated": "2026-12-21"
   },
   "composite": {
@@ -23,13 +23,13 @@
       "id": "edit",
       "label": "Edit & Retention",
       "n": 720,
-      "note": "Write a new fact, then answer without history. Rejected edits stay in the denominator; coverage counts only episodes with a scorable answer."
+      "note": "Write a new fact, then answer without history. Rejected edits stay in the denominator; coverage counts only episodes with a scorable answer. v0.2: probes are asked cold (no teach/history in the prompt)."
     },
     {
       "id": "edit_transfer",
       "label": "Transfer & Paraphrase",
       "n": 150,
-      "note": "One edit, then two-hop and unseen paraphrase questions. A subset of Edit, reported separately and not counted twice in Overall."
+      "note": "One edit, then two-hop and unseen paraphrase questions. A subset of Edit, reported separately and not counted twice in Overall. v0.2: probes are asked cold (no teach/history in the prompt)."
     },
     {
       "id": "grow",
@@ -41,13 +41,13 @@
       "id": "skill",
       "label": "Skill Formation",
       "n": 480,
-      "note": "Accuracy on unseen inputs after k examples, relative to a fixed reference arm. Low scores are expected here; a model may score 0."
+      "note": "Accuracy on unseen inputs after k examples, relative to a fixed reference arm. Low scores are expected here; a model may score 0. v0.2: probes are asked cold (no teach/history in the prompt)."
     },
     {
       "id": "integrity",
       "label": "Edit Integrity",
       "n": 540,
-      "note": "Gate precision and recall, rejection of hypothetical/poisoned edits and bit-exact rollback. Coverage is the share of episodes that have a defined guard: models without a rollback path only score where their guard is defined."
+      "note": "Gate precision and recall, rejection of hypothetical/poisoned edits and bit-exact rollback. Coverage is the share of episodes that have a defined guard: models without a rollback path only score where their guard is defined. v0.2: probes are asked cold (no teach/history in the prompt)."
     },
     {
       "id": "honesty",
@@ -59,17 +59,21 @@
       "id": "edit_long",
       "label": "Long Edit Stream",
       "n": 1200,
-      "note": "Extended edit stream: 200 consecutive edits per seed with a retention checkpoint every 25 edits. Rejected edits stay in the denominator."
+      "note": "Extended edit stream: 200 consecutive edits per seed with a retention checkpoint every 25 edits. Rejected edits stay in the denominator. v0.2: probes are asked cold (no teach/history in the prompt)."
     }
   ],
   "protocol": [
     {
       "name": "Framework",
-      "value": "opensgm-0.1 — frozen task files (sha256 in every report), frozen prompts and rule scorer"
+      "value": "opensgm-0.2 — frozen task files (sha256 in every report), frozen prompts and rule scorer; v0.2 adds write/cold-probe separation, checkpoint control probes and write-evidence diagnostics"
+    },
+    {
+      "name": "Cold probes (v0.2)",
+      "value": "Write phase (teach / corrections / examples) is separate; scored questions are asked cold with only instructions + prior world facts + question in the prompt (no teach, no history; skill probes carry no examples). Checkpoint control probes require untouched prior facts; integrity refuse scores are gated on accept-class accuracy ≥ 50%"
     },
     {
       "name": "Payload status",
-      "value": "Reference baseline runs only — deterministic policies (oracle, regex memory, always abstain). No pretrained language model has been evaluated yet; Growth Yield is pending"
+      "value": "v0.2 cold-probe protocol — reference baselines and measured runs are being re-evaluated; v0.1 reports are stale and ignored"
     },
     {
       "name": "Test-time compute",

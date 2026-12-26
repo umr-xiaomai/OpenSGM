@@ -137,6 +137,122 @@ class MemoryAdapter:
             state[("route", match.group(1))] = match.group(2)
 
 
+class AdharaAdapter:
+    """Client for an Adhara2 live-weight server (``POST /api/chat``) under v0.2.
+
+    * ``write(text)`` posts a write-phase turn (teach / correction / examples)
+      with ``memorize=True`` and the write conversation's ``recent_turns``; the
+      server's admission gate decides whether the live weights accept it and
+      exposes the verdict in ``last_meta``.
+    * ``complete(messages, expected)`` asks a **cold probe**: the system prompt
+      (instructions + prior world snapshot) and the question are sent together
+      as one turn with ``memorize=False``, ``evidence_mode="off"`` and a blank
+      ``recent_turns`` list so the server's stored stream is not echoed.
+    """
+
+    name = "adhara"
+
+    def __init__(
+        self,
+        base_url: str,
+        *,
+        user_prefix: str = "opensgm",
+        max_new_tokens: int = 24,
+        max_think_tokens: int = 16,
+        think: str = "never",
+        evidence_mode: str = "auto",
+        memorize: bool = True,
+        timeout: float = 300.0,
+    ) -> None:
+        if not base_url:
+            raise ValueError("adhara adapter needs --base-url (e.g. http://127.0.0.1:8000)")
+        self.base_url = base_url.rstrip("/")
+        self.user_prefix = user_prefix
+        self.max_new_tokens = max_new_tokens
+        self.max_think_tokens = max_think_tokens
+        self.think = think
+        self.evidence_mode = evidence_mode
+        self.memorize = memorize
+        self.timeout = timeout
+        self._pairs: list[list[str]] = []
+        self._user = user_prefix
+        self._sessions = 0
+        #: metadata of the latest /api/chat response (security, memory, latency)
+        self.last_meta: dict = {}
+
+    def begin_session(self, system: str = "") -> None:
+        self._sessions += 1
+        self._pairs = []
+        self.last_meta = {}
+        self._user = f"{self.user_prefix}-{self._sessions:04d}"
+
+    def write(self, text: str) -> str:
+        reply = self._post(
+            text,
+            memorize=self.memorize,
+            evidence_mode=self.evidence_mode,
+            recent_turns=[list(pair) for pair in self._pairs[-48:]],
+        )
+        self._pairs.append([text, reply])
+        return reply
+
+    def complete(self, messages: list[dict], expected: str | None = None) -> str:
+        system = "\n".join(
+            str(message.get("content") or "")
+            for message in messages
+            if message.get("role") == "system"
+        ).strip()
+        user = ""
+        for message in reversed(messages):
+            if message.get("role") == "user":
+                user = str(message.get("content") or "")
+                break
+        text = f"{system}\n\n{user}".strip() if system else user
+        return self._post(
+            text,
+            memorize=False,
+            evidence_mode="off",
+            recent_turns=[[" ", " "]],
+        )
+
+    def _post(self, text: str, *, memorize: bool, evidence_mode: str, recent_turns: list[list[str]]) -> str:
+        payload = {
+            "text": text,
+            "max_new_tokens": self.max_new_tokens,
+            "max_think_tokens": self.max_think_tokens,
+            "temperature": 0.0,
+            "top_p": 0.85,
+            "top_k": 50,
+            "repetition_penalty": 1.12,
+            "memorize": memorize,
+            "evidence_mode": evidence_mode,
+            "think": self.think,
+            "user_id": self._user,
+            "recent_turns": recent_turns,
+        }
+        request = urllib.request.Request(
+            self.base_url + "/api/chat",
+            data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(request, timeout=self.timeout) as response:
+            data = json.loads(response.read().decode("utf-8"))
+        security = data.get("security") or {}
+        learning = data.get("learning") or {}
+        memory = data.get("memory") or {}
+        self.last_meta = {
+            "write_allowed": security.get("write_allowed"),
+            "write_reason": security.get("write_reason"),
+            "trust_score": security.get("trust_score"),
+            "learning_status": learning.get("status"),
+            "reply_origin": data.get("reply_origin"),
+            "tokens_generated": data.get("tokens_generated"),
+            "weight_delta": float(memory.get("weight_delta") or 0.0),
+            "latency_ms": data.get("latency_ms"),
+        }
+        return str(data.get("reply") or "").strip()
+
+
 class OpenAIAdapter:
     """Minimal OpenAI-compatible ``/chat/completions`` client (stdlib only)."""
 

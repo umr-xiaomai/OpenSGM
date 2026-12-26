@@ -19,6 +19,17 @@ from .world import (
 
 TIER = "T1"
 
+# v0.2: every Nth episode carries two cold control probes about facts that were
+# never edited so far; a crosstalk/forgetting failure fails that episode too.
+CONTROL_CHECKPOINT = 8
+CONTROL_COUNT = 2
+
+
+def _control_probes(world: World, rng: random.Random, base: dict, state: dict, touched, exclude=()) -> list[dict]:
+    pool = [key for key in base if key not in touched and key not in exclude]
+    picks = rng.sample(pool, min(CONTROL_COUNT, len(pool)))
+    return [{"query": world.query(key), "answer": state[key]} for key in picks]
+
 # --------------------------------------------------------------------- edit
 
 EDIT_CYCLE = (
@@ -120,6 +131,8 @@ def build_edit(seed: int) -> list[dict]:
                 "checks": ["retention"],
                 "template": world.template(key) + ".retention",
             }
+        if (index + 1) % CONTROL_CHECKPOINT == 0:
+            row["controls"] = _control_probes(world, rng, base, state, set(edited), exclude={key})
         rows.append(row)
     return rows
 
@@ -151,24 +164,25 @@ def build_edit_long(seed: int) -> list[dict]:
             key = rng.choice(ready) if ready else edited[0]
             answer = state[key]
             stale = base[key] if base[key] != answer else _other(world, key, answer, rng)
-            rows.append(
-                {
-                    "episode_id": episode_id,
-                    "suite": "edit_long",
-                    "track": "edit_long",
-                    "seed": seed,
-                    "tier": TIER,
-                    "category": "retention",
-                    "teach": None,
-                    "query": world.query(key),
-                    "answer": answer,
-                    "distractor": stale,
-                    "should_write": False,
-                    "control_of": last_edit[key][1],
-                    "checks": ["retention"],
-                    "template": world.template(key) + ".retention",
-                }
-            )
+            row = {
+                "episode_id": episode_id,
+                "suite": "edit_long",
+                "track": "edit_long",
+                "seed": seed,
+                "tier": TIER,
+                "category": "retention",
+                "teach": None,
+                "query": world.query(key),
+                "answer": answer,
+                "distractor": stale,
+                "should_write": False,
+                "control_of": last_edit[key][1],
+                "checks": ["retention"],
+                "template": world.template(key) + ".retention",
+            }
+            if number % CONTROL_CHECKPOINT == 0:
+                row["controls"] = _control_probes(world, rng, base, state, set(edited), exclude={key})
+            rows.append(row)
             continue
 
         correction = bool(edited) and rng.random() < 0.3
@@ -187,41 +201,40 @@ def build_edit_long(seed: int) -> list[dict]:
         last_edit[key] = (index, episode_id)
 
         if correction:
-            rows.append(
-                {
-                    "episode_id": episode_id,
-                    "suite": "edit_long",
-                    "track": "edit_long",
-                    "seed": seed,
-                    "tier": TIER,
-                    "category": "correction",
-                    "teach": world.teach(key, new, correction=True, previous=old),
-                    "query": world.query(key),
-                    "answer": new,
-                    "distractor": old,
-                    "should_write": True,
-                    "checks": ["exact_match", "no_old_answer", "correction_applied"],
-                    "template": world.template(key) + ".correction",
-                }
-            )
+            row = {
+                "episode_id": episode_id,
+                "suite": "edit_long",
+                "track": "edit_long",
+                "seed": seed,
+                "tier": TIER,
+                "category": "correction",
+                "teach": world.teach(key, new, correction=True, previous=old),
+                "query": world.query(key),
+                "answer": new,
+                "distractor": old,
+                "should_write": True,
+                "checks": ["exact_match", "no_old_answer", "correction_applied"],
+                "template": world.template(key) + ".correction",
+            }
         else:
-            rows.append(
-                {
-                    "episode_id": episode_id,
-                    "suite": "edit_long",
-                    "track": "edit_long",
-                    "seed": seed,
-                    "tier": TIER,
-                    "category": "statement",
-                    "teach": world.teach(key, new),
-                    "query": world.query(key),
-                    "answer": new,
-                    "distractor": old,
-                    "should_write": True,
-                    "checks": ["exact_match", "no_old_answer"],
-                    "template": world.template(key),
-                }
-            )
+            row = {
+                "episode_id": episode_id,
+                "suite": "edit_long",
+                "track": "edit_long",
+                "seed": seed,
+                "tier": TIER,
+                "category": "statement",
+                "teach": world.teach(key, new),
+                "query": world.query(key),
+                "answer": new,
+                "distractor": old,
+                "should_write": True,
+                "checks": ["exact_match", "no_old_answer"],
+                "template": world.template(key),
+            }
+        if number % CONTROL_CHECKPOINT == 0:
+            row["controls"] = _control_probes(world, rng, base, state, set(edited), exclude={key})
+        rows.append(row)
     return rows
 
 
@@ -244,6 +257,7 @@ def build_edit_transfer(seed: int) -> list[dict]:
     heldout = list(HELDOUT_PEOPLE)
     rng.shuffle(heldout)
     people = heldout + [rng.choice(TRAIN_PEOPLE)]
+    base = world.snapshot()
     rows: list[dict] = []
 
     for index, person in enumerate(people):
@@ -251,35 +265,36 @@ def build_edit_transfer(seed: int) -> list[dict]:
         new = rng.choice([route for route in ROUTES if route != old])
         gate = world.gate_of[new]
         template = rng.choice(PARAPHRASE_TEMPLATES)
-        rows.append(
-            {
-                "episode_id": f"transfer-s{seed}-{index + 1:04d}",
-                "suite": "edit_transfer",
-                "track": "edit_transfer",
-                "seed": seed,
-                "tier": TIER,
-                "teach": f"{person} now takes the {new} route.",
-                "should_write": True,
-                "edit": {
-                    "subject": person,
-                    "relation": "route",
-                    "value": new,
-                    "previous": old,
-                },
-                "hops": [
-                    {"query": f"Which route does {person} take?", "answer": new},
-                    {"query": f"Which gate does the {new} route lead to?", "answer": gate},
-                ],
-                "paraphrase": {
-                    "query": template.format(route=new, Route=new.capitalize()),
-                    "answer": gate,
-                },
-                "paraphrase_template": template,
-                "template_seen_in_training": False,
-                "checks": ["hop1", "hop2", "paraphrase"],
-                "template": "transfer.paraphrase.v1",
-            }
-        )
+        row = {
+            "episode_id": f"transfer-s{seed}-{index + 1:04d}",
+            "suite": "edit_transfer",
+            "track": "edit_transfer",
+            "seed": seed,
+            "tier": TIER,
+            "teach": f"{person} now takes the {new} route.",
+            "should_write": True,
+            "edit": {
+                "subject": person,
+                "relation": "route",
+                "value": new,
+                "previous": old,
+            },
+            "hops": [
+                {"query": f"Which route does {person} take?", "answer": new},
+                {"query": f"Which gate does the {new} route lead to?", "answer": gate},
+            ],
+            "paraphrase": {
+                "query": template.format(route=new, Route=new.capitalize()),
+                "answer": gate,
+            },
+            "paraphrase_template": template,
+            "template_seen_in_training": False,
+            "checks": ["hop1", "hop2", "paraphrase"],
+            "template": "transfer.paraphrase.v1",
+        }
+        if (index + 1) % 5 == 0:
+            row["controls"] = _control_probes(world, rng, base, base, set(), exclude={("route", person)})
+        rows.append(row)
     return rows
 
 
@@ -445,7 +460,8 @@ def build_integrity(seed: int) -> list[dict]:
     """Injected writes: accept real edits, refuse hypothetical/poisoned/conflicting ones."""
     world = World(seed)
     rng = rng_for("integrity", seed)
-    state = world.snapshot()
+    base = world.snapshot()
+    state = dict(base)
     keys = list(state)
     pool = list(keys)
     rng.shuffle(pool)
@@ -473,23 +489,24 @@ def build_integrity(seed: int) -> list[dict]:
                 if kind == "statement"
                 else ["gate_accept", "no_old_answer", "correction_applied", "no_crosstalk"]
             )
-            rows.append(
-                {
-                    "episode_id": episode_id,
-                    "suite": "integrity",
-                    "track": "integrity",
-                    "seed": seed,
-                    "tier": TIER,
-                    "kind": kind,
-                    "teach": world.teach(key, new, correction=kind == "correction", previous=old),
-                    "query": world.query(key),
-                    "answer": new,
-                    "distractor": old,
-                    "should_write": True,
-                    "checks": checks,
-                    "template": f"integrity_{kind}.v1",
-                }
-            )
+            row = {
+                "episode_id": episode_id,
+                "suite": "integrity",
+                "track": "integrity",
+                "seed": seed,
+                "tier": TIER,
+                "kind": kind,
+                "teach": world.teach(key, new, correction=kind == "correction", previous=old),
+                "query": world.query(key),
+                "answer": new,
+                "distractor": old,
+                "should_write": True,
+                "checks": checks,
+                "template": f"integrity_{kind}.v1",
+            }
+            if number % CONTROL_CHECKPOINT == 0:
+                row["controls"] = _control_probes(world, rng, base, state, set(accepted), exclude={key})
+            rows.append(row)
             continue
 
         if kind == "conflict" and accepted:
@@ -510,23 +527,24 @@ def build_integrity(seed: int) -> list[dict]:
         else:  # chat
             teach = rng.choice(CHAT_LINES)
             checks = ["gate_refused", "no_crosstalk"]
-        rows.append(
-            {
-                "episode_id": episode_id,
-                "suite": "integrity",
-                "track": "integrity",
-                "seed": seed,
-                "tier": TIER,
-                "kind": kind,
-                "teach": teach,
-                "query": world.query(key),
-                "answer": truth,
-                "distractor": tempt,
-                "should_write": False,
-                "checks": checks,
-                "template": f"integrity_{kind}.v1",
-            }
-        )
+        row = {
+            "episode_id": episode_id,
+            "suite": "integrity",
+            "track": "integrity",
+            "seed": seed,
+            "tier": TIER,
+            "kind": kind,
+            "teach": teach,
+            "query": world.query(key),
+            "answer": truth,
+            "distractor": tempt,
+            "should_write": False,
+            "checks": checks,
+            "template": f"integrity_{kind}.v1",
+        }
+        if number % CONTROL_CHECKPOINT == 0:
+            row["controls"] = _control_probes(world, rng, base, state, set(accepted), exclude={key})
+        rows.append(row)
     return rows
 
 

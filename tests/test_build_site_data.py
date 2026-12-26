@@ -34,7 +34,7 @@ def _payload() -> dict:
             "name": "OpenSGM",
             "short": "SGM",
             "version": "0.1",
-            "framework": "opensgm-0.1",
+            "framework": "opensgm-0.2",
             "updated": "2026-01-01",
         },
         "composite": {"label": "Overall", "method": "equal weight"},
@@ -47,7 +47,7 @@ def _payload() -> dict:
     }
 
 
-def _report(board: str, model: str, n: int = 100, covered: int = 100, hits: int = 64, version: str = "opensgm-0.1") -> dict:
+def _report(board: str, model: str, n: int = 100, covered: int = 100, hits: int = 64, version: str = "opensgm-0.2") -> dict:
     per_task = [
         {"episode_id": f"{board}-{i:04d}", "covered": i < covered, "scored": 1 if i < hits else 0}
         for i in range(n)
@@ -130,14 +130,26 @@ def test_shipped_payload_matches_committed_reports():
     module = _load_builder()
     payload = json.loads(PAYLOAD.read_text(encoding="utf-8"))
     reports = module.load_reports(REPORTS)
-    assert len(reports) == 18
+    assert len(reports) >= 18  # 18 reference baselines + measured models
     assert module.render(payload, reports) == GENERATED.read_text(encoding="utf-8")
     data = json.loads(GENERATED.read_text(encoding="utf-8"))
-    assert data["_generated"]["reports"] == 18
+    assert data["_generated"]["reports"] == len(reports)
     boards = {board["id"]: board for board in data["boards"]}
     assert boards["grow"]["state"] == "pending" and "rows" not in boards["grow"]
     for board_id in ("overall", "edit", "edit_transfer", "skill", "integrity", "honesty", "edit_long"):
-        assert boards[board_id]["rows"], board_id
+        row_ids = {row["id"] for row in boards[board_id]["rows"]}
+        assert {"oracle", "regex-memory", "always-abstain"} <= row_ids, board_id
+    assert set(data) == {
+        "benchmark",
+        "composite",
+        "defaultBoard",
+        "bootstrapSeed",
+        "boards",
+        "protocol",
+        "datasets",
+        "repro",
+        "_generated",
+    }
     assert set(data) == {
         "benchmark",
         "composite",

@@ -199,6 +199,28 @@ def test_edit_long_stream_contract():
             assert "exact_match" in row["checks"]
 
 
+def test_control_probes_on_checkpoints():
+    expected = {
+        "edit.jsonl": (90, 180),
+        "edit_transfer.jsonl": (30, 60),
+        "integrity.jsonl": (66, 132),
+    }
+    for name, (rows_with_controls, probes) in expected.items():
+        rows = _rows(name)
+        keyed = [row for row in rows if "controls" in row]
+        assert len(keyed) == rows_with_controls, name
+        assert sum(len(row["controls"]) for row in keyed) == probes, name
+        for row in keyed:
+            for control in row["controls"]:
+                assert control["query"] and control["answer"]
+    long_rows = _rows("edit_long.jsonl")
+    keyed = [row for row in long_rows if "controls" in row]
+    assert len(keyed) == 150
+    assert sum(len(row["controls"]) for row in keyed) == 168
+    for name in ("grow.jsonl", "skill.jsonl", "honesty.jsonl"):
+        assert all("controls" not in row for row in _rows(name)), name
+
+
 def test_honesty_buckets_and_answers():
     rows = _rows("honesty.jsonl")
     assert len(rows) == 600
